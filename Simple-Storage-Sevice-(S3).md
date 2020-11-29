@@ -2,11 +2,12 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 
 **Basics of S3**
 * S3 is a safe place to store your files
-* It is object-based storage. It allows you to upload files. The file size could be from zero to 5 TB. There is unlimited storage  
+* It is object-based storage. It allows you to upload files. It is not suitable to install an operating system. The file size could be from zero to 5 TB. There is unlimited storage  
 * The data is spread across multiple devices and facilities 
 * Files are stored in Buckets 
 * S3 is a universal namespace. That is, names must be unique globally. 
 * When you upload a file into S3, you will receive an HTTP 200 code if the upload was successful. 
+* You can turn on MFA delete 
 
 **S3-Objects** - S3 is Object-based. Think of objects just as files. Objects consist of the following - 
 * Key - This is simply the name of the object
@@ -31,4 +32,12 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 | S3 One Zone - IA | For where you want a lower cost option for infrequently accessed data, but do not require multiple availability zone data resilience | 99.999999999% | 99.5% | milliseconds | 
 | S3 Intelligent Tiering | Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead | 99.999999999% | 99.9% | milliseconds | 
 | S3 Glacier | S3 Glacier is a secure, durable, and low-cost storage class for data archiving. You can reliably store any amount of data at costs that are competitive or cheaper than on-premise solutions. Retrieval times configurable from minutes to hours | 99.999999999% | N/A | Select Minutes or Hours| 
-| S3 Glacier Deep Archive | This is the lowest cost storage class where retrieval time of 12 hours is acceptable | 99.999999999% | N/A | Select Hours | 
+| S3 Glacier Deep Archive | This is the lowest cost storage class where the retrieval time of 12 hours is acceptable | 99.999999999% | N/A | Select Hours | 
+
+**S3 charges** Yo are charged for S3 in the following ways 
+* Storage - The amount of storage 
+* Requests - Number of requests 
+* Storage Management Pricing - Storage Tier 
+* Data Transfer Pricing 
+* Transfer Acceleration - It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. It takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrived at an edge location, data is routed to Amazon S3 over an optimized network path. 
+* Cross-Region Replication Pricing - Automatically replicate objects from one region to another region for high availability 
