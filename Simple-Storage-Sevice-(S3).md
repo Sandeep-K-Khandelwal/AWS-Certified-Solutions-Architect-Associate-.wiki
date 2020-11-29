@@ -1,0 +1,34 @@
+S3 provides developers and IT teams with secure, durable, highly-scalable object storage. Amazon S3 is easy to use, with a simple web services interface to store and retrieve any amount of data from anywhere on the web.
+
+**Basics of S3**
+* S3 is a safe place to store your files
+* It is object-based storage. It allows you to upload files. The file size could be from zero to 5 TB. There is unlimited storage  
+* The data is spread across multiple devices and facilities 
+* Files are stored in Buckets 
+* S3 is a universal namespace. That is, names must be unique globally. 
+* When you upload a file into S3, you will receive an HTTP 200 code if the upload was successful. 
+
+**S3-Objects** - S3 is Object-based. Think of objects just as files. Objects consist of the following - 
+* Key - This is simply the name of the object
+* Value - This is simply the data and is made up of a sequence of bytes
+* Version ID - Important for versioning 
+* Metadata - Data about data like TAGS etc
+* Subresources
+  * Access Control Lists
+  * Torrent
+
+**How does data consistency work for S3**
+* Read after Write consistency for PUTS of new objects. If you write a new file and read it immediately afterward, you will be able to view that data
+* Eventual consistency for overwrite PUTS and DELETES (can take some time to propagate). If you update an existing file or delete a file and read it immediately, you may get the older version, or you may not. Basically, changes to objects may take a little bit of time to propagate
+
+**S3 has the following features**
+* **S3 Storage Classes**
+
+| S3 Storage Class | Description | Designed for Durability | Designed for availability | First-byte latency | 
+| --- | --- | --- | --- | --- |
+| S3 Standard | Stored redundantly across multiple devices in multiple facilities, and is designed to sustain the loss of two facilities concurrently | 99.999999999% | 99.99% | milliseconds | 
+| S3 Standard - IA| For data that is accessed less frequently, but required rapid access when needed. Lower fees than standard S3, but you are charged a retrieval fee  | 99.999999999% | 99.9% | milliseconds | 
+| S3 One Zone - IA | For where you want a lower cost option for infrequently accessed data, but do not require multiple availability zone data resilience | 99.999999999% | 99.5% | milliseconds | 
+| S3 Intelligent Tiering | Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead | 99.999999999% | 99.9% | milliseconds | 
+| S3 Glacier | S3 Glacier is a secure, durable, and low-cost storage class for data archiving. You can reliably store any amount of data at costs that are competitive or cheaper than on-premise solutions. Retrieval times configurable from minutes to hours | 99.999999999% | N/A | Select Minutes or Hours| 
+| S3 Glacier Deep Archive | This is the lowest cost storage class where retrieval time of 12 hours is acceptable | 99.999999999% | N/A | Select Hours | 
