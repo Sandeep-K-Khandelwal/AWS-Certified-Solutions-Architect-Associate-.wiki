@@ -70,3 +70,25 @@ S3 buckets can be configured to create access logs that log all requests made to
   * AWS Key Management Service, Managed Keys - SSE-KMS
   * Server-Side Encryption With Customer Provided Keys - SSE-C
 * Client Side Encryption - Client can also encrypt and upload the objects to S3
+
+**S3 Versioning** - Using versioning with S3
+* Stores all versions of an object (including all writes and even if you delete an object)
+* Great backup tool
+* Once enabled, Versioning cannot be disabled, only suspended
+* Integrates with Lifecycle rules
+* Versioning's MFA Delete capability, which uses MFA, can be used to provide an additional layer of security 
+* When the object becomes public, it doesn't make all versions of that object Public. The specific versions have to made Public explicitly to access them
+
+**S3 Lifecycle management**
+* Automates moving your objects between the different storage tiers
+* Can be used in conjunction with versioning 
+* Can be applied to the current versions and previous versions 
+
+**S3 Lock Policies**
+* Use S3 Object Lock to store objects using a write once, read many (WORM) model
+* Object locks can be on individual objects or applied across the bucket as a whole 
+* Object local comes into two modes:
+  * Governance mode - with governance mode, users can't overwrite or delete an object version or alter its lock settings unless they have special permissions
+  * Compliance mode - with compliance mode, a protected object version can't be overwritten or deleted by any user, including the root user in the AWS account 
+
+**S3 Glacier Vault Lock** - allows you to easily deploy and enforce compliance controls for individual S3 Glacier vaults with a Vault Lock Policy. You can specify controls such as WORM in a Vault Lock policy and lock the policy from future edits. Onc locked, the policy can no longer be changed. 
