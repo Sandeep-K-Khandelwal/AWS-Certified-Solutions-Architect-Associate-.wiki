@@ -123,5 +123,9 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Paying account should be used for billing purposes only, Do not deploy resources into the paying account 
   * Enable/Disable AWS Services using Service Control Policies (SCP) either on OU (Organization Unit) or on individual accounts 
 
+**Sharing S3 buckets between accounts** - three different ways to share S3 buckets across accounts 
+  * Using Bucket Policies & IAM (applies across the entire bucket). Programmatic access only 
+  * Using Bucket ACLs & IAM (individual objects). Programmatic access only 
+  * Cross account IAM Roles. Programmatic and console access 
 
 
