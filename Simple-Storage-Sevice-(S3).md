@@ -93,6 +93,11 @@ S3 buckets can be configured to create access logs that log all requests made to
 
 **S3 Glacier Vault Lock** - allows you to easily deploy and enforce compliance controls for individual S3 Glacier vaults with a Vault Lock Policy. You can specify controls such as WORM in a Vault Lock policy and lock the policy from future edits. Onc locked, the policy can no longer be changed. 
 
+**S3 Performance** - 
+ * The S3 prefix is the directory hierarchy between the bucket name and the object itself. In the example `mubucketname/folder1/subfolder1/myfile.png`, `/folder1/subfolder1` is the prefix 
+ * You can achieve a high number of requests: 3500 PUT/COPY/POST/DELETE and 5500 GET/HEAD requests per second per prefix 
+ * You can get better performance by spreading your reads across different prefixes. For example, if you are using two prefixes, you can achieve 11000 requests per second
+
 **S3 Select** -
  * S3 Select is used to retrieve only a subset of data from an object by using simple SQL expressions
  * Get data by rows or columns using simple SQL expressions
