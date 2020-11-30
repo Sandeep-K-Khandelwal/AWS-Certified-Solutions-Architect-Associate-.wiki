@@ -38,7 +38,7 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 
 **S3 charges** - You are charged for S3 in the following ways 
 * Storage - The amount of storage 
-* Requests - Number of requests 
+* Requests and Data retrievals - Number of requests 
 * Storage Management Pricing - Storage Tier 
 * Data Transfer Pricing 
 * Transfer Acceleration - It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. It takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrived at an edge location, data is routed to Amazon S3 over an optimized network path. 
@@ -48,3 +48,12 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 * Bucket policies - Applies across the whole bucket 
 * Object policies - Applies to individual files
 * IAM policies to Users and Groups - Applies to Users and Groups 
+
+**S3 Pricing Tiers** - Here is the S3 tiers listed based on their price 
+1. S3 Standard
+1. S3 - IA
+1. S3 - Intelligent Tiering 
+1. S3 One Zone - IA
+1. S3 Glacier 
+1. S3 Glacier Deep Archive 
+
