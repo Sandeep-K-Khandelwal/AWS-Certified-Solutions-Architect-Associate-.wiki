@@ -92,3 +92,10 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Compliance mode - with compliance mode, a protected object version can't be overwritten or deleted by any user, including the root user in the AWS account 
 
 **S3 Glacier Vault Lock** - allows you to easily deploy and enforce compliance controls for individual S3 Glacier vaults with a Vault Lock Policy. You can specify controls such as WORM in a Vault Lock policy and lock the policy from future edits. Onc locked, the policy can no longer be changed. 
+
+**S3 Select** -
+ * S3 Select is used to retrieve only a subset of data from an object by using simple SQL expressions
+ * Get data by rows or columns using simple SQL expressions
+ * Save money on data transfer and increase data speed
+
+**Glacier Select** - Same as S3 select but works on the objects stored in Glacier 
