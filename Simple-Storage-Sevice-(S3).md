@@ -132,7 +132,12 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Using Bucket ACLs & IAM (individual objects). Programmatic access only 
   * Cross account IAM Roles. Programmatic and console access 
 
-
+**AWS DataSync**
+  * Used to move **large amounts** of data from on-premises to AWS
+  * Used with **NFS** and **SMB** compatible file systems
+  * Replication can be done hourly, daily, or weekly
+  * Install the **DataSync agent** to start the replication 
+  * Can also be used to replicate from **EFS** to **EFS**
 
 
 
