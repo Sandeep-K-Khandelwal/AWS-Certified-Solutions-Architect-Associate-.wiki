@@ -57,3 +57,16 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 1. S3 Glacier 
 1. S3 Glacier Deep Archive 
 
+**S3 Security** - By default, all newly created buckets are PRIVATE. You can set up access control to your buckets using;
+* Bucket Policies - Used to setup access at the Bucket level
+* Access Control Lists - Used to setup access at the individual object level
+
+S3 buckets can be configured to create access logs that log all requests made to the S3 bucket. This can be sent to another bucket and even another bucket in another account.
+
+**S3 Encryption** - 
+* Encryption in Transit is achieved by SSL/TLS
+* Encryption At Rest (Server Side) is achieved by - 
+  * S3 Managed Keys - SSE-S3
+  * AWS Key Management Service, Managed Keys - SSE-KMS
+  * Server-Side Encryption With Customer Provided Keys - SSE-C
+* Client Side Encryption - Client can also encrypt and upload the objects to S3
