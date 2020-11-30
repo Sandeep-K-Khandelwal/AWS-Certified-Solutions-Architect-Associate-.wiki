@@ -42,7 +42,11 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 * Storage Management Pricing - Storage Tier 
 * Data Transfer Pricing 
 * Transfer Acceleration - It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. It takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrived at an edge location, data is routed to Amazon S3 over an optimized network path. 
+S3 Transfer Acceleration utilises the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can use a distinct URL to upload directly to an edge location which will then transfer that file to S3 using Amazon backbone network. You will get a distinct URL to upload.
 * Cross-Region Replication Pricing - Automatically replicate objects from one region to another region for high availability 
+  * Versioning must be enabled on both the source and destination buckets to setup the cross-resgion replication 
+  * Files (and all their existing versions) in an existing bucket are not replicated automatically when replication is turned on. All subsequent updated files will be replicated automatically after the replication is turned on
+  * Deleting individual versions or delete markers will not be replicated
 
 **Restricting bucket access**
 * Bucket policies - Applies across the whole bucket 
@@ -127,5 +131,9 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Using Bucket Policies & IAM (applies across the entire bucket). Programmatic access only 
   * Using Bucket ACLs & IAM (individual objects). Programmatic access only 
   * Cross account IAM Roles. Programmatic and console access 
+
+
+
+
 
 
