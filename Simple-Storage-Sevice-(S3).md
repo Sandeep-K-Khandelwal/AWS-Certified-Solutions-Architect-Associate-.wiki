@@ -97,6 +97,12 @@ S3 buckets can be configured to create access logs that log all requests made to
  * The S3 prefix is the directory hierarchy between the bucket name and the object itself. In the example `mubucketname/folder1/subfolder1/myfile.png`, `/folder1/subfolder1` is the prefix 
  * You can achieve a high number of requests: 3500 PUT/COPY/POST/DELETE and 5500 GET/HEAD requests per second per prefix 
  * You can get better performance by spreading your reads across different prefixes. For example, if you are using two prefixes, you can achieve 11000 requests per second
+ * if you are using SSE-KMS to encrypt your objects in S3, you must keep in mind the KMS limits - 
+    * Uploading/downloading will count towards the KMS quota 
+    * Region-specific quota. However, it's other 55000, 10000 or 30000 requests per second 
+    * Currently, you can not request a quota increase for KMS
+ * Use **multipart uploads** to increase performance when uploading files to S3. Should be used for any files over 100 MB and must be used for any file over 5 GB.
+ * Use **S3 byte-range fetches** to increase performance when downloading file from S3
 
 **S3 Select** -
  * S3 Select is used to retrieve only a subset of data from an object by using simple SQL expressions
@@ -116,5 +122,6 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Always use a strong and complex password on the root account 
   * Paying account should be used for billing purposes only, Do not deploy resources into the paying account 
   * Enable/Disable AWS Services using Service Control Policies (SCP) either on OU (Organization Unit) or on individual accounts 
+
 
 
