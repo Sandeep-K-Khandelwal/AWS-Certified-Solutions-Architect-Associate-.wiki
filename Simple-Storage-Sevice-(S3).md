@@ -99,3 +99,17 @@ S3 buckets can be configured to create access logs that log all requests made to
  * Save money on data transfer and increase data speed
 
 **Glacier Select** - Same as S3 select but works on the objects stored in Glacier 
+
+**AWS Organizations** - 
+* AWS Organizations is an account management service that enables you to consolidate multiple AWS accounts into an organization that you create and centrally manage
+* Advantages of Consolidated billing 
+  * One bill per AWS account 
+  * Very easy to track charges and allocate costs 
+  * Volume pricing discount 
+* Best practices with AWS Organizations 
+  * Always enable MFA on the root account
+  * Always use a strong and complex password on the root account 
+  * Paying account should be used for billing purposes only, Do not deploy resources into the paying account 
+  * Enable/Disable AWS Services using Service Control Policies (SCP) either on OU (Organization Unit) or on individual accounts 
+
+
