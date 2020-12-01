@@ -171,5 +171,14 @@ Snowball can import to S3 and can export from S3.
   * Cached Volumes - Entire dataset is stored on S3 and the most frequently accessed data is cached on site
 * Gateway Virtual Tape Library - For tapes
 
+# AWS Athena
+* Athena is an interactive query service 
+* It allows you to query data stored in S3 using standard SQL 
+* Serverless
+* Commonly used to analyze log data stored in S3
 
-
+# AWS Macie
+* Macie uses AI to analyze data in S3 and helps identity PII (Personal Identifiable Information)
+* Can also be used to analyze CloudTrail  logs for PII suspicious activity 
+* Includes Dashboard, Reports, and Alerting
+* Great for PCI-DSS compliance and to prevent identity theft 
