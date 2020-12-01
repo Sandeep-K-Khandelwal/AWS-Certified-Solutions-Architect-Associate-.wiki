@@ -1,3 +1,4 @@
+# S3
 S3 provides developers and IT teams with secure, durable, highly-scalable object storage. Amazon S3 is easy to use, with a simple web services interface to store and retrieve any amount of data from anywhere on the web.
 
 **Basics of S3**
@@ -115,7 +116,7 @@ S3 buckets can be configured to create access logs that log all requests made to
 
 **Glacier Select** - Same as S3 select but works on the objects stored in Glacier 
 
-**AWS Organizations** - 
+# AWS Organizations
 * AWS Organizations is an account management service that enables you to consolidate multiple AWS accounts into an organization that you create and centrally manage
 * Advantages of Consolidated billing 
   * One bill per AWS account 
@@ -127,20 +128,40 @@ S3 buckets can be configured to create access logs that log all requests made to
   * Paying account should be used for billing purposes only, Do not deploy resources into the paying account 
   * Enable/Disable AWS Services using Service Control Policies (SCP) either on OU (Organization Unit) or on individual accounts 
 
-**Sharing S3 buckets between accounts** - three different ways to share S3 buckets across accounts 
+# Sharing S3 buckets between accounts
+three different ways to share S3 buckets across accounts 
   * Using Bucket Policies & IAM (applies across the entire bucket). Programmatic access only 
   * Using Bucket ACLs & IAM (individual objects). Programmatic access only 
   * Cross account IAM Roles. Programmatic and console access 
 
-**AWS DataSync**
+# AWS DataSync
   * Used to move **large amounts** of data from on-premises to AWS
   * Used with **NFS** and **SMB** compatible file systems
   * Replication can be done hourly, daily, or weekly
   * Install the **DataSync agent** to start the replication 
   * Can also be used to replicate from **EFS** to **EFS**
 
-**AWS Storage Gateway**
+# AWS Snowball
+* Snowball is a petabyte-scale data transport solution that uses secure appliances to transfer large amounts of data into and out of AWS
+* Using Snowball addresses common challenges with large-scale data transfers including high network costs, long transfer times, and security concerns
+* Transferring data using Snowball is simple, secure, fast, and can be as little as one-fifth the cost of a high-speed network
+* Snowball comes in wither 50TB or 80TB size 
+* Once the data transfer job is processed and verified, AWS performs a software erasure of the Snowball appliance  
 
+# AWS Snowball Edge
+
+* AWS Snowball Edge is a 100TB data transfer device with on-board storage and **compute** capabilities 
+* You can use Snowball Edge to move large amounts of data into and out of AWS, as temporary storage for a large amount of datasets, or to support local workloads in remote or offline locations  
+
+# AWS Snowmobile
+* AWS Snowmobile is an Exabyte-scale data transfer service used to move large amounts of data to AWS
+* You can transfer up to 100 PB per Snowmobile, a 45-foot long ruggedized shipping container, pulled by a semi-trailer truck
+* Snowmobile makes it easy to move a massive volume of data to the Cloud, including video libraries, image repositories, even a complete data center migration
+* Transferring data with Snowmobile is secure, fast, and cost-effective 
+
+Snowball can import to S3 and can export from S3.
+
+# AWS Storage Gateway
 * AWS Storage Gateway is a service that connects an on-premises software appliance with cloud-based storage to provide seamless and secure integration between an organization's on-premise IT environment and AWS's storage infrastructure. The service enables you to securely store data in the AWS cloud for scalable and cost-effective storage
 * AWS Storage Gateway's software appliance is available for download as a VM image that can be installed on a host in a data center 
 * Physical storage gateway appliances are also available 
