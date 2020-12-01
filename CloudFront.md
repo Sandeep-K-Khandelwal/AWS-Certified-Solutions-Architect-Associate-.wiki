@@ -5,3 +5,10 @@ A CDN (Content Delivery Network) is a system of distributed servers that deliver
 * **Distribution** - This is the name (URL) given to the CDN which consists of a collection of Edge locations
 * **Web Distribution** - Typically used for Websites
 * **RTMP** - Used for Media Streaming 
+
+**CloudFront/S3 Signed URLs and Cookies**
+* Use Signed URLs/Cookies when you want to secure content so that only the people you authorize are able to access it
+* A signed URL is for individual files. one URL = One File
+* A signed Cookie is for multiple files. one Cookie = Multiple File
+* If the origin is EC2 then use CloudFront URL/Cookie
+* If the origin is S3 then use S3 URL/Cookie 
