@@ -32,8 +32,8 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 | --- | --- | --- | --- | --- |
 | S3 Standard | Stored redundantly across multiple devices in multiple facilities, and is designed to sustain the loss of two facilities concurrently | 99.999999999% | 99.99% | milliseconds | 
 | S3 Standard - IA| For data that is accessed less frequently, but required rapid access when needed. Lower fees than standard S3, but you are charged a retrieval fee  | 99.999999999% | 99.9% | milliseconds | 
-| S3 One Zone - IA | For where you want a lower cost option for infrequently accessed data, but do not require multiple availability zone data resilience | 99.999999999% | 99.5% | milliseconds | 
 | S3 Intelligent Tiering | Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead | 99.999999999% | 99.9% | milliseconds | 
+| S3 One Zone - IA | For where you want a lower cost option for infrequently accessed data, but do not require multiple availability zone data resilience | 99.999999999% | 99.5% | milliseconds | 
 | S3 Glacier | S3 Glacier is a secure, durable, and low-cost storage class for data archiving. You can reliably store any amount of data at costs that are competitive or cheaper than on-premise solutions. Retrieval times configurable from minutes to hours | 99.999999999% | N/A | Select Minutes or Hours| 
 | S3 Glacier Deep Archive | This is the lowest cost storage class where the retrieval time of 12 hours is acceptable | 99.999999999% | N/A | Select Hours | 
 
