@@ -22,4 +22,4 @@ IAM allows you to manage users and their level of access to the AWS console.
 * New users have no permissions when first created. We need to explicitly assign the permissions to them 
 * New users are assigned Access Key ID and Secret Access Keys when first created. These are completely optional. You only get to view these only once. If you lose them you have to regenerate them. 
 * Always set up MFA for the root account for security purpose 
-* You can create and customize your own password rotaio policies 
+* You can create and customize your own password rotaion policies 
