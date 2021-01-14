@@ -45,3 +45,39 @@ S3 is object-based storage. An object consists of
 * S3 Intelligent tiering - Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead 
 * S3 Glacier - S3 Glacier is a secure, durable, and low-cost storage class for data archiving. Retrieval times configurable from minutes to hours. 
 * S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest cost storage class where the retrieval time of 12 hours is acceptable 
+
+# S3 tier pricing
+Here is the list of S3 tiers in the order of higher to lower price
+1. S3 standard
+1. S3 IA (Infrequently accessed)
+1. S3 Intelligent tiering
+1. S3 One Zone - IA
+1. S3 Glacier
+1. S3 Glacier Deep Archive
+
+# S3 Security
+By default, all newly created buckets are PRIVATE. You can set up access control to your bucket using- 
+* Bucket Policies - Applies at the bucket level
+* Access Control Lists - Applies at an individual object level
+
+S3 buckets can be configured to create access logs that log all requests made to the S3 bucket. This can be sent to another bucket and even another bucket in another account.
+
+# S3 Encryption
+Encryption can be applied at Bucket level or at an individual level
+* Encryption in Transit is achieved by SSL/TLS 
+* Encryption at Rest (at Server side) is achieved by 
+  * S3 Managed keys(SSE-S3) - AWS manage the keys 
+  * AWS Key Management Service, Managed Keys (SSE-KMS) - Customer and AWS both manage the keys using KMS service
+  * Server-Side Encryption with Customer Provide Keys (SSE-C) - The customer manages the keys completely and provides them to AWS
+* Client-Side Encryption - Client encrypts the data and upload to S3
+
+# S3 Versioning 
+* Versioning stores all versions of an object (including all writes even if you delete an object)
+* Great backup tool
+* Once enabled, **versioning cannot be disabled**, only suspended
+* Integrates with **lifecycle** rules
+* Versioning **MFA delete capability**, which used multi-factor authentication, can be used to provide an additional layer of security 
+* Once an object becomes public then only that object becomes public and other versions of that file don't become public automatically. We need to make the object version public explicitly if we want to make it public
+* When an object is deleted, only the delete marker is added and the original object remains in the versioning. We can recover the file by deleting the delete marker
+* We need to delete individual versions explicitly 
+  
