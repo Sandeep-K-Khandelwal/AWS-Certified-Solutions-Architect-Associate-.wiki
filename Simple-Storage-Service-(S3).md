@@ -80,4 +80,9 @@ Encryption can be applied at Bucket level or at an individual level
 * Once an object becomes public then only that object becomes public and other versions of that file don't become public automatically. We need to make the object version public explicitly if we want to make it public
 * When an object is deleted, only the delete marker is added and the original object remains in the versioning. We can recover the file by deleting the delete marker
 * We need to delete individual versions explicitly 
+
+# S3 Lifecycle management 
+* Automates moving your objects between the different storage tiers 
+* Can be used in conjunction with versioning  
+* Can be applied to the current version and previous versions 
   
