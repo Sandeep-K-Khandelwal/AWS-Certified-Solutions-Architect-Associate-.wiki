@@ -86,3 +86,10 @@ Encryption can be applied at Bucket level or at an individual level
 * Can be used in conjunction with versioning  
 * Can be applied to the current version and previous versions 
   
+# S3 Lock policies and Glacier Vault Lock
+* Use **S3 Object Lock** to store objects using a write-once read many (WORM) mode
+* S3 Object Lock can be on individual objects or **applied across the bucket** as a whole 
+* Objects lock comes in two modes:
+  * Governance mode - Users can't overwrite or delete an object version or alter its lock settings unless they have special permissions
+  * Compliance mode - A protected version can't be overwritten or deleted by any user, including the root user in your AWS account 
+* **S3 Glacier Vault Lock** allows you to easily deploy and enforce compliance controls for individual Glacier vaults with a Vault lock policy. You can specify controls such as WORM in a Vault Lock policy and lock the policy from future edits. Once locked, the policy can no longer be changed 
