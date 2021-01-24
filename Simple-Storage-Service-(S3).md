@@ -115,3 +115,17 @@ Encryption can be applied at Bucket level or at an individual level
   * Get data by rows or columns using simple SQL expressions 
   * Save money on **data transfer** and increase speed 
   * Glacier select is similar to S3 select but it retrieves the data from the Glacier
+
+# AWS Organizations
+AWS Organizations is an account management service that enables you to consolidate multiple AWAS accounts into an organization that you create and centrally manage. This can help to track changes and allocate costs into multiple accounts and get volume pricing discount. 
+  * Always enable multi-factor authentication on the root account
+  * Always use a strong and complex password on the root account 
+  * Paying account should be used for billing purposes only. Do not deploy resources into the paying account
+  * Enable/Disable AWS services using Service Control Policies (SCP) either on OU or on individual accounts 
+
+# Sharing S3 Buckets Between Accounts 
+Three different ways to share S3 buckets across accounts 
+  * Using Bucket Policies and IAM (applies across the entire bucket). Programmatic Access Only
+  * Using Cucket ACLs & IAM (Individual objects). Programmatic Access Only
+  * cross-account IAM Roles. Programmatic and Console access
+  
