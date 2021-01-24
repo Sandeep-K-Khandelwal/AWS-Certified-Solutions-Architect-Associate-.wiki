@@ -93,3 +93,14 @@ Encryption can be applied at Bucket level or at an individual level
   * Governance mode - Users can't overwrite or delete an object version or alter its lock settings unless they have special permissions
   * Compliance mode - A protected version can't be overwritten or deleted by any user, including the root user in your AWS account 
 * **S3 Glacier Vault Lock** allows you to easily deploy and enforce compliance controls for individual Glacier vaults with a Vault lock policy. You can specify controls such as WORM in a Vault Lock policy and lock the policy from future edits. Once locked, the policy can no longer be changed 
+
+# S3 Performance
+* S3 Prefix
+  * `/mybucketname/folder1/folder2/file.jpg`. **It has prefix `/folder1/folder2/`**
+  * You can achieve a high number of requests: **3,500 PUT/COPY/POST/DELETE** and **5.500 GET/HEAD** requests per second per-prefix
+  * You can get better performance by spreading your read across different prefixes. For example, if you are using **two prefixes**, you can achieve **11,000 requests per second**
+* SSE-KMS
+  * If you are using SSE-KMS to encrypt your objects in S3, you must keep in mind the KMS limits 
+  * Uploading/downloading will count toward the **KMS quota**
+  * Region-specific, however, it's either **5,500 10,000 or 30,000** requests per second 
+  * Currently, you **cannot** request a quota increase for KMS
