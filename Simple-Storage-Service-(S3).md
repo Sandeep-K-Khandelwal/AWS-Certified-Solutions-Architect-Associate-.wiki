@@ -138,3 +138,10 @@ Three different ways to share S3 buckets across accounts
  
 # S3 Transfer Acceleration
 S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can use a distinct to upload directly to an edge location which will then transfer that file to S3. You will get a distant URL to upload the file.
+
+# AWS DataSync
+  * Used to move a **large amount** of data from on-remises to AWS
+  * Used with **NFS-** and **SMB-compatible** file systems
+  * **Replication** can be done hourly, daily, or weekly
+  * Install the **DataSync agent** to start the replication
+  * Can be used to replicate **EFS** to **EFS**
