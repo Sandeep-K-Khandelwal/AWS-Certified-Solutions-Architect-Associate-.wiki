@@ -109,3 +109,9 @@ Encryption can be applied at Bucket level or at an individual level
   * Should be used for any files **over 100MB** and must be used for any file **over 5 GB**
 * S3 byte-range fetch
   * Use **S3-byte range fetches** to increase performance when **downloading files** from S3
+
+# S3 Select and Glacier Select
+  * S3 select is used to **retrieve only a subset of data** from an object using simple SQL expressions 
+  * Get data by rows or columns using simple SQL expressions 
+  * Save money on **data transfer** and increase speed 
+  * Glacier select is similar to S3 select but it retrieves the data from the Glacier
