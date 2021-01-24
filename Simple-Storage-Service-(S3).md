@@ -129,3 +129,12 @@ Three different ways to share S3 buckets across accounts
   * Using Cucket ACLs & IAM (Individual objects). Programmatic Access Only
   * cross-account IAM Roles. Programmatic and Console access
   
+# Cross Region Replication
+  * Versioning must be enabled in both the source and destination buckets
+  * Files already in an existing bucket are not replicated automatically when Cross-region replication is turned on
+  * All subsequently updated files will be replicated automatically 
+  * Delete markers are not replicated
+  * Deleting individual versions or delete markers will not be replicated 
+ 
+# S3 Transfer Acceleration
+S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can use a distinct to upload directly to an edge location which will then transfer that file to S3. You will get a distant URL to upload the file.
