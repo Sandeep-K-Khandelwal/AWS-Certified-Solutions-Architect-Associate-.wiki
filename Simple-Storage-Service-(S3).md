@@ -104,3 +104,8 @@ Encryption can be applied at Bucket level or at an individual level
   * Uploading/downloading will count toward the **KMS quota**
   * Region-specific, however, it's either **5,500 10,000 or 30,000** requests per second 
   * Currently, you **cannot** request a quota increase for KMS
+* Multipart upload
+  * Use **multipart uploads** to increase performance when **uploading files** to S3
+  * Should be used for any files **over 100MB** and must be used for any file **over 5 GB**
+* S3 byte-range fetch
+  * Use **S3-byte range fetches** to increase performance when **downloading files** from S3
