@@ -156,6 +156,6 @@ A Content Delivery Network (CDN) is a system of distributed servers (network) th
   * Amazon CloudFront can be used to deliver your entire website, including dynamic, static, streaming, and interactive content using a global network of edge location. Requests for your content are automatically routed to the nearest edge locations, so content is delivered with the best possible performance.
   * Edge locations are not just READ only - you can write to them too
   * Objects are cached for the life of TTL (Time to To Live)
-  * You can clear the cached objects, but you will be charged 
+  * You can invalidate the cached objects, but you will be charged 
  
 
