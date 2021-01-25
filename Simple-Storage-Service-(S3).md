@@ -145,3 +145,17 @@ S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your
   * **Replication** can be done hourly, daily, or weekly
   * Install the **DataSync agent** to start the replication
   * Can be used to replicate **EFS** to **EFS**
+
+# AWS CloudFront
+A Content Delivery Network (CDN) is a system of distributed servers (network) that deliver webpages and other web content to a user based on the geographic locations of the user, the origin of the webpage, and a content delivery server. 
+  * Edge location - This is the location where the content will be cached. This is separate from an AWS Region/AZ
+  * Origin - This is the origin of all the files that the CDN will distribute. This can be an S3 bucket, an EC2 instance, an Elastic Load Balancer, or Route53
+  * Distribution - This is the name given to the CDN which consists of a collection of Edge locations 
+     * Web Distribution - Typically used for websites
+     * RTMP - Used for media streaming 
+  * Amazon CloudFront can be used to deliver your entire website, including dynamic, static, streaming, and interactive content using a global network of edge location. Requests for your content are automatically routed to the nearest edge locations, so content is delivered with the best possible performance.
+  * Edge locations are not just READ only - you can write to them too
+  * Objects are cached for the life of TTL (Time to To Live)
+  * You can clear the cached objects, but you will be charged 
+ 
+
