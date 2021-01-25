@@ -153,9 +153,19 @@ A Content Delivery Network (CDN) is a system of distributed servers (network) th
   * Distribution - This is the name given to the CDN which consists of a collection of Edge locations 
      * Web Distribution - Typically used for websites
      * RTMP - Used for media streaming 
-  * Amazon CloudFront can be used to deliver your entire website, including dynamic, static, streaming, and interactive content using a global network of edge location. Requests for your content are automatically routed to the nearest edge locations, so content is delivered with the best possible performance.
+  * Amazon CloudFront is an Amazon CDN that can be used to deliver your entire website, including dynamic, static, streaming, and interactive content using a global network of edge location. Requests for your content are automatically routed to the nearest edge locations, so content is delivered with the best possible performance.
   * Edge locations are not just READ only - you can write to them too
   * Objects are cached for the life of TTL (Time to To Live)
   * You can invalidate the cached objects, but you will be charged 
  
+# CloudFront signed URLs or signed cookies
+  * A signed URL is for individual files. 1 URL = 1 file
+  * A signed cookie is for multiple files. 1 cookie = multiple files
+  * When we create a signed URL or signed cookie then we attach a policy. The policy can include URL expiration, IP ranges, trusted signers
+  * If your origin is EC2 then use CloudFront signed URL/cookie
+
+# S3 signed URL
+  * Issues a request as the IAM user who creates the resigned URL
+  * has a limited lifetime
+  * If your origin is S3 then use S3 signed URL
 
