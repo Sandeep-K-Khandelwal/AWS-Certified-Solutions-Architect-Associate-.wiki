@@ -11,7 +11,7 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 # The key fundamentals of S3 are
 S3 is object-based storage. An object consists of 
 * Key (This is simply the name of the object)
-* value (This is simply the data and is made up of aa sequence of bytes)
+* value (This is simply the data and is made up of a sequence of bytes)
 * Version ID (Important for versioning) 
 * Metadata (Data about the data you are storing)
 * Subseresources
@@ -44,7 +44,7 @@ S3 is object-based storage. An object consists of
 * S3 One Zone - IA - For where you want a lower-cost option for infrequently accessed data, but do not require multiple availability zone data resilience 
 * S3 Intelligent tiering - Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead 
 * S3 Glacier - S3 Glacier is a secure, durable, and low-cost storage class for data archiving. Retrieval times configurable from minutes to hours. 
-* S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest cost storage class where the retrieval time of 12 hours is acceptable 
+* S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest-cost storage class where the retrieval time of 12 hours is acceptable 
 
 # S3 tier pricing
 Here is the list of S3 tiers in the order of higher to lower price
@@ -60,16 +60,16 @@ By default, all newly created buckets are PRIVATE. You can set up access control
 * Bucket Policies - Applies at the bucket level
 * Access Control Lists - Applies at an individual object level
 
-S3 buckets can be configured to create access logs that log all requests made to the S3 bucket. This can be sent to another bucket and even another bucket in another account.
+S3 buckets can be configured to create access logs that log all requests made to the S3 bucket. This can be sent to another bucket in the same AWS account and even another bucket in another account.
 
 # S3 Encryption
-Encryption can be applied at Bucket level or at an individual level
+Encryption can be applied at the Bucket level or at an individual level
 * Encryption in Transit is achieved by SSL/TLS 
 * Encryption at Rest (at Server side) is achieved by 
   * S3 Managed keys(SSE-S3) - AWS manage the keys 
   * AWS Key Management Service, Managed Keys (SSE-KMS) - Customer and AWS both manage the keys using KMS service
   * Server-Side Encryption with Customer Provide Keys (SSE-C) - The customer manages the keys completely and provides them to AWS
-* Client-Side Encryption - Client encrypts the data and upload to S3
+* Client-Side Encryption - Client encrypts the data and upload it to S3
 
 # S3 Versioning 
 * Versioning stores all versions of an object (including all writes even if you delete an object)
@@ -117,16 +117,16 @@ Encryption can be applied at Bucket level or at an individual level
   * Glacier select is similar to S3 select but it retrieves the data from the Glacier
 
 # AWS Organizations
-AWS Organizations is an account management service that enables you to consolidate multiple AWAS accounts into an organization that you create and centrally manage. This can help to track changes and allocate costs into multiple accounts and get volume pricing discount. 
-  * Always enable multi-factor authentication on the root account
-  * Always use a strong and complex password on the root account 
-  * Paying account should be used for billing purposes only. Do not deploy resources into the paying account
+AWS Organizations is an account management service that enables you to consolidate multiple AWAS accounts into an organization that you create and centrally manage. This can help to track changes and allocate costs into multiple accounts and get a volume pricing discount. 
+  * Always enable multi-factor authentication on the root/master account
+  * Always use a strong and complex password on the root/master account 
+  * Paying account should be used for billing purposes only. Do not deploy resources into the paying (root/master) account
   * Enable/Disable AWS services using Service Control Policies (SCP) either on OU or on individual accounts 
 
 # Sharing S3 Buckets Between Accounts 
 Three different ways to share S3 buckets across accounts 
   * Using Bucket Policies and IAM (applies across the entire bucket). Programmatic Access Only
-  * Using Cucket ACLs & IAM (Individual objects). Programmatic Access Only
+  * Using Bucket ACLs & IAM (Individual objects). Programmatic Access Only
   * cross-account IAM Roles. Programmatic and Console access
   
 # Cross Region Replication
@@ -137,7 +137,7 @@ Three different ways to share S3 buckets across accounts
   * Deleting individual versions or delete markers will not be replicated 
  
 # S3 Transfer Acceleration
-S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can use a distinct to upload directly to an edge location which will then transfer that file to S3. You will get a distant URL to upload the file.
+S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can directly upload to an edge location which will then transfer that file to S3. You will get a distant URL to upload the file.
 
 # AWS DataSync
   * Used to move a **large amount** of data from on-remises to AWS
