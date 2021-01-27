@@ -178,6 +178,15 @@ AWS Snowball Edge is a 100TB data transfer device with on-board storage and comp
 # AWS Snowmobile
 AWS Snowmobile is an Exabyte-sale data transfer service used to move extremely large amounts of data to AWS. You can transfer up to 100OPB of data per Snowmobile, a 45-foot long ruggedized shipping container, pulled by a semi-trailer truck.
 
+# Storage Gateway
+A storage gateway is a service that connects an on-premises software appliance with cloud-based storage to provide seamless and secure integration between an organization's on-premises IT environment and AWS's storage infrastructure. 
+* File Gateway - For flat files, stored directly to S3
+* Volume Gateway 
+  * Stored volumes - Entire Dataset is stored on-site and is asynchronously backed up to S3
+  * Caches volumes - Entire dataset is stored on S3 and the most frequently accessed data is cached on site
+* Gateway Virtual Tape Library - For tapes
+
+
 
 
 
