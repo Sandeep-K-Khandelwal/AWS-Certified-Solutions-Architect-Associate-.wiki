@@ -186,6 +186,17 @@ A storage gateway is a service that connects an on-premises software appliance w
   * Caches volumes - Entire dataset is stored on S3 and the most frequently accessed data is cached on site
 * Gateway Virtual Tape Library - For tapes
 
+# Athena vs Macie
+* Athena
+  * Athena is an interactive query service
+  * It allows you to query data located in S3 using SQL
+  * Serverless
+  * Commonly used to analyze log data stored in S3
+* Macie
+  * Macie uses AI to analyze data in S3 and helps identify PII
+  * Can also be used to analyze CloudTrail logs for suspicious API activity 
+  * Included Dashboards, Reports, and Alerting
+  * Great for PCI-DSS compliance and preventing ID theft
 
 
 
