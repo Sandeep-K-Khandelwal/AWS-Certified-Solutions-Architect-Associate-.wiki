@@ -20,3 +20,19 @@ Elastic Compute Cloud (EC2) is a web service that provided resizable compute cap
 * Security Groups are **STATEFUL**. If you create an inbound rule allowing traffic in, that traffic is automatically back out again
 * You cannot block specific IPS addresses using Security Groups, instead use Network Access Control Lists
 * You can specify allow rules, but not deny rules
+
+# EBS
+Amazon Elastic Block Store (EBS) provides persistent block storage volumes for use with Amazon EC2 instances in the AWS Cloud. Each Amazon EBS volume is automatically replicated within its availability zone to protect you from component failure, offering high availability and durability
+
+* 5 Different types of EBS storage -
+  * General Purpose SSD - General purpose SSD volume that balances price and performance for a wide variety of transaction workloads
+  * Provisioned IOPS SSD - Highest-performance SSD volume designed for mission-critical applications
+  * Throughput Optimized HDD - Low-cost HDD volume designed for frequently accessed, throughput intensive workloads
+  * Cold HDD - Lowest cost HDD volume designed for less frequently accessed workloads
+  * EBS Magnetic - Previous generation HDD
+
+| Volume Types      | General Purpose SSD | Provisioned IOPS SSD | Throughput Optimized HDD | Cold HDD    | EBS Magnetic | 
+|-------------------|---------------------|----------------------|--------------------------|-------------|--------------|
+| Use Cases         | Most work Loads     | Databases            | Big Data & DataWarehouse |File Servers | Workloads where data is infrequently accessed|
+| API Name          | gp2                 | io1                  | st1                      | sc1         | Standard     |
+| Max. IOPS/ Volume | 16,000              | 64,000               | 500                      | 250         | 40-200       |
