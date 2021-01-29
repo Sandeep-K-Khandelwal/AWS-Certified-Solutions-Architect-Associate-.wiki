@@ -7,7 +7,7 @@ Elastic Compute Cloud (EC2) is a web service that provided resizable compute cap
 
 # EC2 Tips
 * Termination protection is turned off by default, you must turn it on
-* On an EBS backed instance, the default action is for the root EBS to be deleted when the instance is terminated 
+* On an EBS backed instance, the default action is for the root EBS to be deleted when the instance is terminated and additional EBS attached to the instance doesn't delete by default. However, these default settings can be changed.
 * EBS root volume of your AMI can be encrypted. You can also use a third-party tool (such as bit locker etc) to encrypt the root volume, or this can be done while creating the AMIs in the console or using the API
 * Aditional volumes can be encrypted 
 
@@ -36,3 +36,16 @@ Amazon Elastic Block Store (EBS) provides persistent block storage volumes for u
 | Use Cases         | Most work Loads     | Databases            | Big Data & DataWarehouse |File Servers | Workloads where data is infrequently accessed|
 | API Name          | gp2                 | io1                  | st1                      | sc1         | Standard     |
 | Max. IOPS/ Volume | 16,000              | 64,000               | 500                      | 250         | 40-200       |
+
+* EBS Facts
+  * Volume exists on EBS. Think of EBS as a virtual hard disk
+  * Snapshots exist on S3. Think of snapshots as a photograph of the disk
+  * Snapshots are a point in time copies of Volumes
+  * Snapshots are incremental - This means that only the blocks that have changed since your last snapshots are moved to S3
+  * If this is your first snapshot, it may take some time to create
+  * To create a snapshot for Amazon EBS volumes that serve as root devices, you should stop the instance before taking the snapshots as a best practice. However, you can take a snapshot while the instance is running 
+  * You can create AMI's from snapshots
+  * You can change EBS volume sizes on the fly, including changing the size and storage type
+  * Volumes will always be in the same availability zone as the EC2 instance
+  * To move an EC2 volume from one AZ to another, take a snapshot of it, create an AMI from the snapshot and then use the AMI to launch the EC2 instance in a new AZ
+  * To move an EC2 volume from one region to another, take a snapshot of it, create an AMI from the snapshot and then copy the AMI from one region to another region. The use the copied AMI to launch the new EC2 instance in the new region
