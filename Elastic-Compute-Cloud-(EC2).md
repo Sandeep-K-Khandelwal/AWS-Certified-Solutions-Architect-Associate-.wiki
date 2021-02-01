@@ -49,3 +49,17 @@ Amazon Elastic Block Store (EBS) provides persistent block storage volumes for u
   * Volumes will always be in the same availability zone as the EC2 instance
   * To move an EC2 volume from one AZ to another, take a snapshot of it, create an AMI from the snapshot and then use the AMI to launch the EC2 instance in a new AZ
   * To move an EC2 volume from one region to another, take a snapshot of it, create an AMI from the snapshot and then copy the AMI from one region to another region. The use the copied AMI to launch the new EC2 instance in the new region
+
+# EBS Vs Instance store Volumes
+* Instance Store Volumes are sometimes called Ephemeral Storage
+* Instance store volumes cannot be stopped. If the underlying host fails, you will lose your data
+* EBS backed instances can be stopped. You will not lose the data on this instance if it is stopped 
+* You can reboot both, you will not lose your data
+* By default, both ROOT volumes will be deleted on termination. However, with EBS volumes, you can tell AWS to keep the root device volume
+
+# ENI vs ENA vs EFA
+* **ENI** - For basic networking. Perhaps you need a separate management network to your application network or a separate logging network and you need to do this at low cost, in this scenario use multiple ENIs for each network 
+* **ENA (Enhanced Network)** - For when you need speeds between 10GBPS and 100GBPS. Anywhere you need reliable, high throughput.
+* **EFA (Elastic Fabric Adaptor)** - For when you need to accelerate High-Performance Computing (HPC) and machine learning applications or if you need to do an OS by-pass. If you see a scenario question mentioning HPC or ML and asking what network you want, choose EFA.
+
+
