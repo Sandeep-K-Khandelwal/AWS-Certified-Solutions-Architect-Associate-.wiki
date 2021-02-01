@@ -81,3 +81,25 @@ Amazon Elastic Block Store (EBS) provides persistent block storage volumes for u
 * Spot instances are not good for Persistent workload, Critical jobs, Databases
 * **Spot Fleets** - A Spot Fleet is a collection of Spot Instances and, optionally On-Demand instances. The Spot Fleet attempts to launch the number of Spot Instances and On-Demand Instances to meet the target capacity you specified if the Spot Fleet request. The request for Spot Instances is fulfilled if there is the available capacity and the maximum price you specified in the request exceeds the current Spot Price. The Spot Fleet also attempts to maintain its target capacity fleet if your Spot instances are interrupted. 
 
+# EC2 Hibernate
+When you hibernate an EC2 instance, the operating system is told to perform hibernation (suspend-to-disk). Hibernation saves the contents from the instance memory (RAM) to your Amazon EBS root volume. We persist the instance's Amazon EBS root volume and any attached Amazon EBS data volumes. 
+
+When we start the instance out of the hibernation:
+* The Amazon EBS root volume is restored to its previous state 
+* the RAM contents are reloaded
+* The processed that were previously running on the instance is resumed
+* Previously attached data volumes are reattached and the instance retains its Instance ID
+
+**Hibernate facts**
+* With EC2 Hibernate, the instance boots much faster. The operating system does not need to reboot because the in-memory state (RAM) is preserved. 
+* The instance hibernate is useful for long-running processes and services that take time to initialize 
+* EC2 hibernate preserves the in-memory RAM on persistent storage (EBS)
+* Much faster to boot up because you do not need to reload the operating system
+* Instance RAM must be less than 150 GB
+* Instance families include C3, C4, C5, M3, M4, M5, R3, R4, and R5
+* Available for Windows, Amazon Linux 2 AMI, and Ubuntu 
+* Instance can't be hibernated for more than 60 days
+* Available for On-Demand instances and Reserved instances 
+* Root volume should be encrypted 
+
+
