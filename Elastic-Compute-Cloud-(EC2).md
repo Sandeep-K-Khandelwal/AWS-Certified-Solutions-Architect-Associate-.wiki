@@ -62,4 +62,15 @@ Amazon Elastic Block Store (EBS) provides persistent block storage volumes for u
 * **ENA (Enhanced Network)** - For when you need speeds between 10GBPS and 100GBPS. Anywhere you need reliable, high throughput.
 * **EFA (Elastic Fabric Adaptor)** - For when you need to accelerate High-Performance Computing (HPC) and machine learning applications or if you need to do an OS by-pass. If you see a scenario question mentioning HPC or ML and asking what network you want, choose EFA.
 
+# EBS volume encryption
+* Snapshots of encrypted volumes are encrypted automatically
+* Volumes restored from encrypted snapshots are encrypted automatically 
+* You can share snapshots, but only if they are unencrypted 
+* These snapshots can be shared with other AWS accounts or made public but they have to be unencrypted 
+* You can now encrypt root device volumes upon creation of the EC2 instance 
+* In case you didn't encrypt the root device volume at the time of EC2 creation, you can encrypt using the below process
+  * Create a snapshot of the unencrypted root device volume 
+  * Create a copy of the snapshot and select the encrypt option
+  * Create an AMI from the encrypted snapshot
+  * Use that AMI to launch new encrypted instances 
 
