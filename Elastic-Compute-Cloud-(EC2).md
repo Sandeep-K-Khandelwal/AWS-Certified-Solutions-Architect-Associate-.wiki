@@ -102,4 +102,21 @@ When we start the instance out of the hibernation:
 * Available for On-Demand instances and Reserved instances 
 * Root volume should be encrypted 
 
+# CloudWatch
+* Amazon CloudWatch is a monitoring service to monitor your AWS resources, as well as the applications that you run on AWS
+* CloudWatch monitors the performance 
+* CludWatch with EC2 will monitor events every 5 minutes by default. You can have 1-minute intervals by turning on details monitoring 
+* We can create AloudWatch alarms that trigger notifications 
+* CloudWatch can monitor things like
+  * Compute - EC2 instances, Autoscaling Groups, Elastic Load Balancers, Route53 Health Checks
+  * Storage & Content Delivery - EBS Volumes, Storage Gateways, CloudFront
+* CloudWatch can monitor Host level metrics such as:
+  * CPU
+  * Network
+  * Disk
+  * Status Check
+
+# CloudTrail
+AWS CloudTrail increases visibility into your user and resource activity by recording AWS Management Console actions and API calls. You can identify which users and accounts called AWS, the resource IP address from which the calls were made, and when the calls occurred. 
+
 
