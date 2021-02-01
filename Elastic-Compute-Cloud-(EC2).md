@@ -74,3 +74,10 @@ Amazon Elastic Block Store (EBS) provides persistent block storage volumes for u
   * Create an AMI from the encrypted snapshot
   * Use that AMI to launch new encrypted instances 
 
+# Spot instances
+* Amazon EC2 Spot instances let you take advantage of unused EC2 capacity in the AWS Cloud. Spot Instances are available at up to 90% discount compared to On-Demand prices. You can use Spot Instances for various stateless, fault-tolerant, or flexible applications, such a big data, containerized workloads, CI/CD web servers, high-performance computing (HPC), and other test and development workloads. 
+* To use Spot Instances, you must first decide on your maximum Spot price. The instance will be provisioned so long as the Spot price is BELOW your maximum Spot price. The hourly Spot price varies depending on capacity and region. If the Spot price goes above your maximum, you have two minutes to stop or terminate your instance. 
+* You may also use a Spot block to stop your Spot Instances from being terminated even if the Spot price goes over your max Spot price. You can set Spot blocks for between one to size hours currently. 
+* Spot instances are not good for Persistent workload, Critical jobs, Databases
+* **Spot Fleets** - A Spot Fleet is a collection of Spot Instances and, optionally On-Demand instances. The Spot Fleet attempts to launch the number of Spot Instances and On-Demand Instances to meet the target capacity you specified if the Spot Fleet request. The request for Spot Instances is fulfilled if there is the available capacity and the maximum price you specified in the request exceeds the current Spot Price. The Spot Fleet also attempts to maintain its target capacity fleet if your Spot instances are interrupted. 
+
