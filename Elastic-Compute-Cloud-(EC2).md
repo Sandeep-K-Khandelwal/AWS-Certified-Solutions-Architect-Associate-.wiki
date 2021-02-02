@@ -123,4 +123,14 @@ When we start the instance out of the hibernation:
 # CloudTrail
 AWS CloudTrail increases visibility into your user and resource activity by recording AWS Management Console actions and API calls. You can identify which users and accounts called AWS, the resource IP address from which the calls were made, and when the calls occurred. 
 
+# AWS Command Line
+* You can interact with AWS from anywhere in the world by just using the command line (CLI)
+* You will need to set up access in IAM by creating an access key and secret access
+* With the above setup, the access key and secret access will be stored as plain text at the client end and that could be a security issue
+* To avoid the security issue, we could create and attach a role to the AWS services
+* Roles are more secure than storing your access key and secret access key on individual instances 
+* Roles are easier to manage
+* Roles can be assigned to an EC2 instance after it is created using both the console & command line
+* Roles are universal - You can use them in any region
+
 
