@@ -44,7 +44,7 @@ S3 is object-based storage. An object consists of
 * S3 One Zone - IA - For where you want a lower-cost option for infrequently accessed data, but do not require multiple availability zone data resilience 
 * S3 Intelligent tiering - Designed to optimize costs by automatically moving data to the most effective access tier, without performance impact or operational overhead 
 * S3 Glacier - S3 Glacier is a secure, durable, and low-cost storage class for data archiving. Retrieval times configurable from minutes to hours. 
-* S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest-cost storage class where the retrieval time of 12 hours is acceptable 
+* S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest-cost storage class where the retrieval time of 12 hours is acceptable
 
 # S3 tier pricing
 Here is the list of S3 tiers in the order of higher to lower price
