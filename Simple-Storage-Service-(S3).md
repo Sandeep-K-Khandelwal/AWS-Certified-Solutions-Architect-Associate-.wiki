@@ -7,6 +7,8 @@ S3 provides developers and IT teams with secure, durable, highly-scalable object
 * **S3 is a universal namespace**. that is, names must be unique globally
 * Not suitable to install an operating system on
 * Successful uploads will generate a 200 HTTP status code
+* Bucket names share a common namespace. You cannot have the same bucket name as someone else
+* When you view your buckets you view them globally but you can have buckets in individual regions 
 
 # The key fundamentals of S3 are
 S3 is object-based storage. An object consists of 
@@ -55,10 +57,11 @@ Here is the list of S3 tiers in the order of higher to lower price
 1. S3 Glacier
 1. S3 Glacier Deep Archive
 
-# S3 Security
-By default, all newly created buckets are PRIVATE. You can set up access control to your bucket using- 
-* Bucket Policies - Applies at the bucket level
-* Access Control Lists - Applies at an individual object level
+# Restriting Bucket Access
+By default, all newly created buckets are PRIVATE. You can set up access control to your bucket using - 
+* Bucket Policies - Applies across the entire bucket
+* Object policies (Access Control Lists) - Applies to individual files
+* IAM Policies to Users and Groups - Applies to Users and Groups
 
 S3 buckets can be configured to create access logs that log all requests made to the S3 bucket. This can be sent to another bucket in the same AWS account and even another bucket in another account.
 
@@ -129,7 +132,7 @@ Three different ways to share S3 buckets across accounts
   * Using Bucket ACLs & IAM (Individual objects). Programmatic Access Only
   * cross-account IAM Roles. Programmatic and Console access
   
-# Cross Region Replication - Once turned on, the objects are replicated from one region to another automatically. It is useful for the data replication 
+# Cross Region Replication - Once turned on, the objects from one bucket are replicated from one region to another automatically. It is useful for the data replication 
   * Versioning must be enabled in both the source and destination buckets
   * Files already in an existing bucket are not replicated automatically when Cross-region replication is turned on
   * All subsequently updated files will be replicated automatically 
