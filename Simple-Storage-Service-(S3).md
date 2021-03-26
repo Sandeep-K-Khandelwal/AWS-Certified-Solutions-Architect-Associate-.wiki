@@ -31,7 +31,7 @@ S3 is object-based storage. An object consists of
 * Requests
 * Storage Management Pricing 
 * Data Transfer Pricing 
-* Transfer Acceleration - It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. Transfer acceleration takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrives at an edge location, data is routed to Amazon S3 over an optimized network path. 
+* Transfer Acceleration
 * Cross-Region Replication pricing 
 
 # How does data consistency works for S3
@@ -129,7 +129,7 @@ Three different ways to share S3 buckets across accounts
   * Using Bucket ACLs & IAM (Individual objects). Programmatic Access Only
   * cross-account IAM Roles. Programmatic and Console access
   
-# Cross Region Replication
+# Cross Region Replication - Once turned on, the objects are replicated from one region to another automatically. It is useful for the data replication 
   * Versioning must be enabled in both the source and destination buckets
   * Files already in an existing bucket are not replicated automatically when Cross-region replication is turned on
   * All subsequently updated files will be replicated automatically 
@@ -137,7 +137,7 @@ Three different ways to share S3 buckets across accounts
   * Deleting individual versions or delete markers will not be replicated 
  
 # S3 Transfer Acceleration
-S3 Transfer Acceleration utilizes the CloudFront Edge Network to accelerate your uploads to S3. Instead of uploading directly to your S3 bucket, you can directly upload to an edge location which will then transfer that file to S3. You will get a distant URL to upload the file.
+It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. Transfer acceleration takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrives at an edge location, data is routed to Amazon S3 over an optimized network path. 
 
 # AWS DataSync
   * Used to move a **large amount** of data from on-remises to AWS
