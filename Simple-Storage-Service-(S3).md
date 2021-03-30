@@ -48,7 +48,7 @@ S3 is object-based storage. An object consists of
 * S3 Glacier - S3 Glacier is a secure, durable, and low-cost storage class for data archiving. Retrieval times configurable from minutes to hours. 
 * S3 Glacier Deep Archive - S3 Glacier Deep Archive is Amazon S3's lowest-cost storage class where the retrieval time of 12 hours is acceptable
 
-# S3 tier pricing
+# S3 pricing tiers
 Here is the list of S3 tiers in the order of higher to lower price
 1. S3 standard
 1. S3 IA (Infrequently accessed)
