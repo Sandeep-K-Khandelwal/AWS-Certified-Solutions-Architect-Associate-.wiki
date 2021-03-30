@@ -132,7 +132,8 @@ Three different ways to share S3 buckets across accounts
   * Using Bucket ACLs & IAM (Individual objects). Programmatic Access Only
   * cross-account IAM Roles. Programmatic and Console access
   
-# Cross Region Replication - Once turned on, the objects from one bucket are replicated from one region to another automatically. It is useful for the data replication 
+# Cross Region Replication 
+Once turned on, the objects from one bucket are replicated from one region to another automatically. It is useful for the data replication 
   * Versioning must be enabled in both the source and destination buckets
   * Files already in an existing bucket are not replicated automatically when Cross-region replication is turned on
   * All subsequently updated files will be replicated automatically 
