@@ -137,14 +137,17 @@ Once turned on, the objects from one bucket are replicated from one region to an
   * Versioning must be enabled in both the source and destination buckets
   * Files already in an existing bucket are not replicated automatically when Cross-region replication is turned on
   * All subsequently updated files will be replicated automatically 
+  * The permission of files from source to destination bucket is not replicated
+  * The versions are not replicated
   * Delete markers are not replicated
   * Deleting individual versions or delete markers will not be replicated 
+  * Cross-region replication can happen with buckets in different AWS accounts 
  
 # S3 Transfer Acceleration
 It enables the fast, easy, and secure transfer of files over long distances between your end-users and the S3 bucket. Transfer acceleration takes advantage of Amazon CloudFront's globally distributed edge locations. As the data arrives at an edge location, data is routed to Amazon S3 over an optimized network path. 
 
 # AWS DataSync
-  * Used to move a **large amount** of data from on-remises to AWS
+  * Used to move a **large amount** of data from on-premises to AWS
   * Used with **NFS-** and **SMB-compatible** file systems
   * **Replication** can be done hourly, daily, or weekly
   * Install the **DataSync agent** to start the replication
