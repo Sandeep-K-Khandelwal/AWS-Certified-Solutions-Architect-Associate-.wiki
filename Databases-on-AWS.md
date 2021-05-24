@@ -79,5 +79,5 @@ Amazon DynamoDB is a fast and flexible NoSQL database service for all applicatio
 * Stored on SSD storage
 * Spread across 3 geographically distinct data centers
 * Two types of reads
-  * Eventual Consistent Read (default)
-  * Strongly Consistent Reads 
+  * Eventual Consistent Read (default) - Consistency across all copies of data is usually reached within a second. Repeating a read after a short time should return the updated data (Best read performance). This is enabled by default. 
+  * Strongly Consistent Reads - A strongly consistent read return a result that reflects all writes that received a successful response prior to the read
