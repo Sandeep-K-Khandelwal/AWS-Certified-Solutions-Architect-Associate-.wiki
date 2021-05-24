@@ -52,6 +52,7 @@ Multi-AZ is for disaster recovery only. It is not primarily used for improving p
 * MySQL Server
 * PostgreSQL
 * MariaDB
+You can force a failover from one AZ to another by rebooting the RDS instance 
 
 ### Read Replicas
 Read replicas allows you to have a read-only copy of our production database. This is achieved by using asynchronous replication from the primary RDS instance to the read replica. You use read replicas primarily for very read-heavy database workloads. Read replicas is available for the following databases-
@@ -73,3 +74,10 @@ The point about Read replicas
 * Read replicas can be promoted to be their own databases. This breaks the replication 
 * You can have a read replica in a second region 
 
+### DynamoDB
+Amazon DynamoDB is a fast and flexible NoSQL database service for all applications that need consistent, single-digit millisecond latency at any scale. It is a fully managed database and supports both document and key-value data models. Its flexible data model and reliable performance make it a great fit for mobile, web, gaming,ad-tech, IoT, and many other applications.
+* Stored on SSD storage
+* Spread across 3 geographically distinct data centers
+* Two types of reads
+  * Eventual Consistent Read (default)
+  * Strongly Consistent Reads 
