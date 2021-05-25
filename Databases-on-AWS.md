@@ -1,17 +1,36 @@
 ### Amazon Relational databases (RDS) - OLTP
-* Microsoft SQL Server
-* Oracle
-* MySQL Server
-* PostgreSQL
-* Amazon Aurora
-* MariaDB
+#### Microsoft SQL Server
+#### Oracle
+#### MySQL Server
+#### PostgreSQL
+#### Amazon Aurora
+* Amazon Aurora is a MySQL and PostgreSQL-compatible relational database engine that combines the speed and availability of high-end commercial databases with the simplicity and cost-effectiveness of open source databases <be>
+* Amazon Aurora provides up to five times better performance than MySQL and three times better than PostgreSQL databases at a much lower price point, whilst delivering similar performance and availability 
+* Things to know about Aurora: 
+  * Start with 10GB, scales in 10GB increments to 64TB (storage autoscaling) 
+  * Compute resources can scale up to 32vCPUs and 244 GB of memory 
+  * 2 copies of your data are contained in each availability zone, with a minimum of three availability zones. Total 6 copies of your data
+* Scaling Aurora
+  * Aurora is designed to transparently handle the loss of up to two copies of data without affecting database write availability and up to three copies without affecting read availability 
+  * Aurora storage is also self-healing. Data blocks and disks are continuously scanned for errors and repaired automatically 
+* Three types of Aurora replicas:
+  * Aurora Replicas - Currently 15 
+  * MySQL Read Replicas - Currently 5
+  * PostgreSQL - Currently 1
+* Backups
+  * Automated backups are always enabled on Amazon Aurora DB instances. BAckups do not impact database performance 
+  * You can also take snapshots with Aurora. This also does not impact performance 
+  * You can share Aurora snapshots with other AWS accounts 
+* Amazon Aurora Serverless - This is an on-demand, auto-scaling configuration for the MySQL-compatible and PostgreSQL-compatible editions of Amazon Aurora. An Aurora serverless DB cluster automatically starts up, shuts down, and scales capacity up or down based on your applications, needs. Aurora Serverless provides a relatively simple, cost-effective option for infrequent, intermittent, or unpredictable workloads 
+
+#### MariaDB
 
 ### Amazon NoSQL Database
 * DynamoDB
 
 ### Amazon Datawarehouse solution (OLAP) - It is used for Business Intelligence or Data Warehousing
 #### Redshift
-Amazon Redshift is a fast and powerful, fully managed, petabyte-scale data warehouse service in the cloud. Customers can start small just 0.25 USD per hour with no commitments or upfront costs and scale to a petabyte or more for 1000USD per terabyte per year, less than a tenth of most other data warehousing solutions. Readshift can be configured as follows:
+Amazon Redshift is a fast and powerful, fully managed, petabyte-scale data warehouse service in the cloud. Customers can start small just 0.25 USD per hour with no commitments or upfront costs and scale to a petabyte or more for 1000USD per terabyte per year, less than a tenth of most other data warehousing solutions. Redshift can be configured as follows:
 * Single Node (160GB)
 * Multi-Node
   * Leader node - Manages client connections and received queries 
