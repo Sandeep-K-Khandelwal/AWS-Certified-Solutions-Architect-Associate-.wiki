@@ -60,9 +60,14 @@ Redshift Availability:
 * Currently only available in 1 AZ, you can't enable multi-AZ
 * Can restore snapshots to new AZs in the event of an outage 
 
-### Amazon Caching Solution - Elasticache. It is used to speed up the performance of existing databases (frequent identical queries)
+### Amazon Caching Solution - Elasticache. It is used to speed up the performance of existing databases and we application(frequent identical queries)
+Elasticache is a web service that makes it easy to deploy, operate and scale an in-memory cache in the cloud. The service improves the performance of web applications by allowing you to retrieve information from fast, managed, in-memory caches, instead of relying entirely on slower disk-based databases. <br>
+Elasticache supports two open-source in-memory caching engines:
+
 * Memcached
 * Redis
+  * Redis is Multi-AZ
+  * You can do backups and restores of Redis 
 
 ### Amazon RDS points
 * RDS runs on Virtual machines
@@ -92,9 +97,9 @@ Encryption at rest is supported by the following-
 Encryption is done using the AWS Key Management Service (KMS). Once your RDS instance is encrypted, the data stored at rest in the underlying storage is encrypted, as are its automated backups, read replicas, and snapshots. 
 
 ### What is Multi-AZ
-Multi-AZ allows you to have an exact copy of your production database in another Availability Zone. AWS handles the replication for you, so when your production database is written to, this write will automatically be synchronized to the stand-by database. <br>
-In the event of planned database maintenance, DB instance failure, or an availability zone failure, Amazon RDS will automatically failover to the standby so that the database operations can resume quickly without administrative intervention. No DNS endpoint change is required<br>
-Multi-AZ is for disaster recovery only. It is not primarily used for improving performance. For performance improvement, you need read replicas. It is available for the following databases-
+Multi-AZ allows you to have an exact copy of your production database in another Availability Zone. AWS handles the replication for you, so when your production database is written to, this write will automatically be synchronized to the standby database. <br>
+In the event of planned database maintenance, DB instance failure, or an availability zone failure, Amazon RDS will automatically fail over to the standby so that the database operations can resume quickly without administrative intervention. No DNS endpoint change is required<br>
+Multi-AZ is for disaster recovery only. It is not primarily used for improving performance. For performance improvement, you need to have read replicas. It is available for the following databases-
 * SQL Server
 * Oracle
 * MySQL Server
@@ -129,3 +134,22 @@ Amazon DynamoDB is a fast and flexible NoSQL database service for all applicatio
 * Two types of reads
   * Eventual Consistent Read (default) - Consistency across all copies of data is usually reached within a second. Repeating a read after a short time should return the updated data (Best read performance). This is enabled by default. 
   * Strongly Consistent Reads - A strongly consistent read return a result that reflects all writes that received a successful response prior to the read
+
+### Database Migration Service (DMS)
+* DMS allows you to migrate databases from one source to another target
+* You can use AWS DMS to migrate your data into the AWS cloud, between on-premise instance (through an AWS cloud setup), or between combinations of cloud and on-premises setup 
+* You can do homogeneous migrations (same database engine) or heterogeneous migrations
+* If you do a heterogeneous migration, you will need the AWS Schema Conversion Tool (SCT)
+
+### Caching Services
+Caching is a balancing act between up-to-date, accurate information and latency. We can use the following services to cache on AWS:
+* CloudFront
+* API Gateway
+* ElastiCache - Memcached and Redis
+* DynamoDB Accelerator (DAX)
+
+### Elastic Map Reduce (EMR)
+* EMR is used for big data processing
+* Consists of a master node, a core node, and (optionally) a task node 
+* By default, log data is stored in the master node
+* You can configure replication to S3 on 5-minute intervals for all log data from the master node. This can help to recover in case of master node termination. However, this can only be configured when creating the cluster for the first time. 
