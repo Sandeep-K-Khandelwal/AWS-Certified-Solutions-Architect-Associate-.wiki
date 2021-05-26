@@ -26,7 +26,13 @@
 #### MariaDB
 
 ### Amazon NoSQL Database
-* DynamoDB
+#### DynamoDB
+Amazon DynamoDB is a fast and flexible NoSQL database service for all applications that need consistent, single-digit millisecond latency at any scale. It is a fully managed database and supports both document and key-value data models. Its flexible data model and reliable performance make it a great fit for mobile, web, gaming,ad-tech, IoT, and many other applications.
+* Stored on SSD storage
+* Spread across 3 geographically distinct data centers
+* Two types of reads
+  * Eventual Consistent Read (default) - Consistency across all copies of data is usually reached within a second. Repeating a read after a short time should return the updated data (Best read performance). This is enabled by default. 
+  * Strongly Consistent Reads - A strongly consistent read return a result that reflects all writes that received a successful response prior to the read
 
 ### Amazon Datawarehouse solution (OLAP) - It is used for Business Intelligence or Data Warehousing
 #### Redshift
@@ -126,14 +132,6 @@ The point about Read replicas
 * You can create read replicas of Multi-AZ source databases
 * Read replicas can be promoted to be their own databases. This breaks the replication 
 * You can have a read replica in a second region 
-
-### DynamoDB
-Amazon DynamoDB is a fast and flexible NoSQL database service for all applications that need consistent, single-digit millisecond latency at any scale. It is a fully managed database and supports both document and key-value data models. Its flexible data model and reliable performance make it a great fit for mobile, web, gaming,ad-tech, IoT, and many other applications.
-* Stored on SSD storage
-* Spread across 3 geographically distinct data centers
-* Two types of reads
-  * Eventual Consistent Read (default) - Consistency across all copies of data is usually reached within a second. Repeating a read after a short time should return the updated data (Best read performance). This is enabled by default. 
-  * Strongly Consistent Reads - A strongly consistent read return a result that reflects all writes that received a successful response prior to the read
 
 ### Database Migration Service (DMS)
 * DMS allows you to migrate databases from one source to another target
